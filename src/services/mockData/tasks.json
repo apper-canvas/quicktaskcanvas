@@ -1,0 +1,52 @@
+[
+  {
+    "Id": 1,
+    "id": "task-1",
+    "title": "Review project proposal",
+    "description": "Go through the Q4 project proposal and prepare feedback",
+    "category": "work",
+    "completed": false,
+    "createdAt": "2024-01-15T09:00:00.000Z",
+    "completedAt": null
+  },
+  {
+    "Id": 2,
+    "id": "task-2",
+    "title": "Schedule dentist appointment",
+    "description": "Call Dr. Smith's office for checkup",
+    "category": "health",
+    "completed": false,
+    "createdAt": "2024-01-15T10:30:00.000Z",
+    "completedAt": null
+  },
+  {
+    "Id": 3,
+    "id": "task-3",
+    "title": "Buy groceries",
+    "description": "Milk, eggs, bread, vegetables",
+    "category": "shopping",
+    "completed": true,
+    "createdAt": "2024-01-14T08:00:00.000Z",
+    "completedAt": "2024-01-15T14:20:00.000Z"
+  },
+  {
+    "Id": 4,
+    "id": "task-4",
+    "title": "Plan weekend trip",
+    "description": "Research hotels and activities for the beach trip",
+    "category": "personal",
+    "completed": false,
+    "createdAt": "2024-01-15T16:45:00.000Z",
+    "completedAt": null
+  },
+  {
+    "Id": 5,
+    "id": "task-5",
+    "title": "Finish quarterly report",
+    "description": "Complete sales analysis and submit to manager",
+    "category": "work",
+    "completed": false,
+    "createdAt": "2024-01-15T11:15:00.000Z",
+    "completedAt": null
+  }
+]
